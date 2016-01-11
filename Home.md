@@ -1,5 +1,7 @@
 # Welcome to the phpPGN wiki!
 
+By following J'adoube Initiative's philosophy, this project aims to aggregate several functionalities and documentations related to PGN manipulation in one place. In addition to the following information, check out PGN Standard and Related projects.
+
 ### Importing phpPGN
 In order to use phpPGN in your project, proceed with one of the following steps:
 * Place the code into your project by git-pulling it; or
