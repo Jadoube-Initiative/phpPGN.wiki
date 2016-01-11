@@ -7,7 +7,7 @@ In order to use phpPGN in your project, proceed with one of the following steps:
 
 ### Building phpPGN.phar
 In order to build it, first the ini `phar.readonly` directive must be set to **Off**. Use `php --ini` to check
-where is your cli's ini file, and edit it:
+where is your cli's ini file (let's say `/etc/php5/cli/php.ini` for example), and edit it:
 ```
 $ php --ini
 $ sudo nano /etc/php5/cli/php.ini
