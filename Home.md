@@ -2,7 +2,7 @@
 
 ### Importing phpPGN
 In order to use phpPGN in your project, proceed with one of the following steps:
-* Place the code into your project; or
+* Place the code into your project by git-pulling it; or
 * Download the PHAR (not possible yet) file and include it into your project (see the available [samples](https://github.com/Jadoube-Initiative/phpPGN/tree/master/samples)).
 
 ### Building phpPGN.phar
@@ -12,7 +12,7 @@ where is your cli's ini file (let's say `/etc/php5/cli/php.ini` for example), an
 $ php --ini
 $ sudo nano /etc/php5/cli/php.ini
 ```
-Finally go to phpPGN's build directory and run `createPhar.php`:
+Finally, go to phpPGN's build (say `/home/user/projects/phpPGN/build`) directory and run `createPhar.php`:
 ```
 $ cd /home/user/projects/phpPGN/build
 $ ./createPhar.php
