@@ -18,5 +18,4 @@ $ cd /home/user/projects/phpPGN/build
 $ ./createPhar.php
 ```
 ### Getting help
-phpPGN is part of J'adoube Initiative which is a relatively new project and it does not have a well-established documentation yet. Please contact us via:
-* jadoube@googlegroups.com
+phpPGN is part of J'adoube Initiative. Please contact us via: jadoube@googlegroups.com
