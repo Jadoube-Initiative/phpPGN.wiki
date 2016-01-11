@@ -1,4 +1,3 @@
-### Related Projects
 Here are some interesting related projects:
 * **pgn4web**: javascript chess games viewer for websites, blogs and live broadcasts 
  * http://pgn4web.casaschi.net/home.html
@@ -7,7 +6,7 @@ Here are some interesting related projects:
  * https://wordpress.org/plugins/tags/pgn4web
  * http://www.chessgames.com/pgn4webhelp.html
 
-### Links
+### Other Useful Links
 Here are some other web pages that might be of interest too:
 * Adam's Computer Chess Utility Programs - http://adamsccpages.blogspot.com.br/p/computer-chess-utility-programs.html
 * PGN Reader/Viewer/Writer List and miscellaneous tools - http://computer-chess.org/doku.php?id=computer_chess:wiki:lists:pgn_reader_viewer_writer_list
