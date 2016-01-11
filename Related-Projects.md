@@ -5,6 +5,11 @@ Here are some interesting related projects:
  * https://github.com/ornicar/pgn4web
  * https://wordpress.org/plugins/tags/pgn4web
  * http://www.chessgames.com/pgn4webhelp.html
+* **Chesspad**: Feature-rich chess game viewer and editor
+ * http://www.wmlsoftware.com/chesspad.html
+* **Scid**: Shane's Chess Information Database
+ * http://scid.sourceforge.net/
+ * http://sourceforge.net/p/scid/wiki/GetResources/
 
 ### Other Useful Links
 Here are some other web pages that might be of interest too:
